@@ -1,0 +1,86 @@
+{
+  "accuracy": 100.0,
+  "total_samples": 10,
+  "results": [
+    {
+      "text": "This product is amazing and wonderful",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "correct": true,
+      "positive_score": 2,
+      "negative_score": 0
+    },
+    {
+      "text": "I love this great item",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "correct": true,
+      "positive_score": 2,
+      "negative_score": 0
+    },
+    {
+      "text": "Excellent quality and fantastic service",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "correct": true,
+      "positive_score": 2,
+      "negative_score": 0
+    },
+    {
+      "text": "Outstanding experience highly recommend",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "correct": true,
+      "positive_score": 1,
+      "negative_score": 0
+    },
+    {
+      "text": "Perfect product exactly what I needed",
+      "actual": "Positive",
+      "predicted": "Positive",
+      "correct": true,
+      "positive_score": 1,
+      "negative_score": 0
+    },
+    {
+      "text": "This product is terrible and awful",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "correct": true,
+      "positive_score": 0,
+      "negative_score": 2
+    },
+    {
+      "text": "I hate this bad item",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "correct": true,
+      "positive_score": 0,
+      "negative_score": 2
+    },
+    {
+      "text": "Poor quality and horrible service",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "correct": true,
+      "positive_score": 0,
+      "negative_score": 2
+    },
+    {
+      "text": "Disappointing experience do not recommend",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "correct": true,
+      "positive_score": 0,
+      "negative_score": 1
+    },
+    {
+      "text": "Defective product waste of money",
+      "actual": "Negative",
+      "predicted": "Negative",
+      "correct": true,
+      "positive_score": 0,
+      "negative_score": 2
+    }
+  ]
+}
